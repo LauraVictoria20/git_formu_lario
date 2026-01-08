@@ -2,7 +2,7 @@
 
 ?>
 <div class="container">
-    <h2>Formulário</h2>
+    <h2>Formulário de usuario</h2>
 
     <form action="#" method="post">
         
